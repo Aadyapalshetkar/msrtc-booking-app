@@ -1,0 +1,270 @@
+.search-results-page {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: #020617;
+  padding-bottom: 4rem;
+}
+
+.search-header {
+  background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%);
+  color: white;
+  padding: 4rem 0;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px -10px rgba(225, 29, 72, 0.5);
+}
+
+.search-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.inline-icon {
+  opacity: 0.7;
+}
+
+.search-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.results-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+/* Bus Card styling */
+.bus-card {
+  background: rgba(30, 41, 59, 0.9);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bus-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.4);
+}
+
+.bus-type {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.shivneri { background: rgba(13, 110, 253, 0.1); color: #0d6efd; }
+.shivshahi { background: rgba(249, 115, 22, 0.1); color: #ea580c; }
+.hirkani { background: rgba(16, 185, 129, 0.1); color: #059669; }
+
+.date-controls button {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.date-controls button:hover {
+  background: #334155;
+}
+
+.current-date {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #f8fafc;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.departure, .arrival {
+  display: flex;
+  flex-direction: column;
+}
+
+.time {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.location {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.duration-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  position: relative;
+}
+
+.bus-action {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+/* Transfer Route styling */
+.info-banner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #0d6efd;
+}
+
+.transfer-card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.transfer-segment {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.segment-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 24px;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid #e11d48;
+  background: white;
+  z-index: 2;
+  box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.2);
+}
+
+.dot.target {
+  background: #e11d48;
+  box-shadow: 0 0 15px rgba(225, 29, 72, 0.6);
+}
+
+.vertical-line {
+  flex: 1;
+  width: 2px;
+  background: repeating-linear-gradient(180deg, #e11d48 0, #e11d48 6px, transparent 6px, transparent 12px);
+  background-size: 100% 24px;
+  min-height: 50px;
+  animation: moveLine 1s linear infinite;
+}
+
+@keyframes moveLine {
+  from { background-position: 0 0; }
+  to { background-position: 0 24px; }
+}
+
+.segment-content {
+  flex: 1;
+  padding-bottom: 2rem;
+}
+
+.transfer-layover {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 3rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #eff6ff;
+  border-radius: 8px;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.transfer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.total-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.total-price {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.total-price small {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .bus-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  
+  .bus-action {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 1.5rem;
+  }
+  
+  .time-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
